@@ -5,17 +5,17 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Disney Adventure 迪士尼探險號｜航程手帳</title>
-    <meta name="app-build" content="2026-11-19-public-guide-v1">
+    <meta name="app-build" content="2026-12-23-ship-link-v1">
     <script>
-        window.__DCL_GUIDE_BUILD__ = '2026-11-19-public-guide-v1';
+        window.__DCL_GUIDE_BUILD__ = '2026-12-23-ship-link-v1';
         document.documentElement.dataset.appBuild = window.__DCL_GUIDE_BUILD__;
         console.info('[Disney Adventure Guide] build', window.__DCL_GUIDE_BUILD__);
     </script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    <link rel="stylesheet" href="style.css?v=2026-11-19-public-guide-v1">
-    <link rel="manifest" href="manifest.json?v=2026-11-19-public-guide-v1">
-    <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png?v=2026-11-19-public-guide-v1">
-    <link rel="apple-touch-icon" href="icons/icon-192.png?v=2026-11-19-public-guide-v1">
+    <link rel="stylesheet" href="style.css?v=2026-12-23-ship-link-v1">
+    <link rel="manifest" href="manifest.json?v=2026-12-23-ship-link-v1">
+    <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png?v=2026-12-23-ship-link-v1">
+    <link rel="apple-touch-icon" href="icons/icon-192.png?v=2026-12-23-ship-link-v1">
     <meta name="theme-color" content="#086F9A">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -186,7 +186,20 @@
   </section>
  </div>
  <div id="explore" class="notebook-view" data-view="explore" hidden>
-  <header class="view-heading"><p class="eyebrow">ON BOARD / 船上</p><h1>今天想去哪裡？</h1></header>
+  <header class="view-heading explore-heading" id="explore-heading">
+   <div><p class="eyebrow">ON BOARD / 船上</p><h1>今天想去哪裡？</h1></div>
+   <a class="ship-tour" href="./ship-3d/#from-explore">
+    <svg aria-hidden="true" viewBox="0 0 56 36" fill="none">
+     <path fill="#ff6370" d="M13 4h7v8h-7zm13 0h7v8h-7z"/>
+     <path fill="#fff" d="M6 18v-6h4V9h26l5 5h4l4 5z"/>
+     <path stroke="#08658a" stroke-width="2" stroke-dasharray="3 2" d="M10 15h31"/>
+     <path fill="#ffda77" d="M2 20h34l18-3-7 10H9z"/>
+     <path stroke="currentColor" stroke-linecap="round" stroke-width="2" d="M5 31q5 3 10 0t10 0 10 0 10 0 8 0"/>
+    </svg>
+    <span>3D 郵輪導覽</span>
+    <svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10h14m-6-6 6 6-6 6"/></svg>
+   </a>
+  </header>
   <div class="explore-tabs segmented" aria-label="船上內容">
    <button type="button" data-explore-tab="facilities" aria-pressed="true">樓層導覽</button>
    <button type="button" data-explore-tab="playbook" aria-pressed="false">實用攻略</button>
@@ -225,16 +238,16 @@
 <button type="button" id="back-to-top" title="回到頂端" aria-label="回到頂端"><i class="fa-solid fa-arrow-up" aria-hidden="true"></i></button>
 <div id="app-announcement" role="status" class="sr-only"></div>
 <footer class="notebook-footer">Disney Adventure · 我們的 2027 海上假期</footer>
-<script src="travel-reference-data.js?v=2026-11-19-public-guide-v1"></script>
-<script src="data.js?v=2026-11-19-public-guide-v1"></script>
-<script src="journey-presentation-data.js?v=2026-11-19-public-guide-v1"></script>
-<script src="search-entity-registry.js?v=2026-11-19-public-guide-v1"></script>
-<script src="search-keyword-taxonomy.js?v=2026-11-19-public-guide-v1"></script>
-<script src="onboard-lookup-data.js?v=2026-11-19-public-guide-v1"></script>
-<script src="explore-presentation-data.js?v=2026-11-19-public-guide-v1"></script>
-<script src="itinerary-planner.js?v=2026-11-19-public-guide-v1"></script>
-<script src="planner-ui.js?v=2026-11-19-public-guide-v1"></script>
-<script src="script.js?v=2026-11-19-public-guide-v1"></script>
+<script src="travel-reference-data.js?v=2026-12-23-ship-link-v1"></script>
+<script src="data.js?v=2026-12-23-ship-link-v1"></script>
+<script src="journey-presentation-data.js?v=2026-12-23-ship-link-v1"></script>
+<script src="search-entity-registry.js?v=2026-12-23-ship-link-v1"></script>
+<script src="search-keyword-taxonomy.js?v=2026-12-23-ship-link-v1"></script>
+<script src="onboard-lookup-data.js?v=2026-12-23-ship-link-v1"></script>
+<script src="explore-presentation-data.js?v=2026-12-23-ship-link-v1"></script>
+<script src="itinerary-planner.js?v=2026-12-23-ship-link-v1"></script>
+<script src="planner-ui.js?v=2026-12-23-ship-link-v1"></script>
+<script src="script.js?v=2026-12-23-ship-link-v1"></script>
     <script>
         if ('serviceWorker' in navigator && window.location.protocol !== 'file:') {
             window.addEventListener('load', () => {

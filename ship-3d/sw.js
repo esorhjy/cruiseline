@@ -1,4 +1,4 @@
-const CACHE_NAME = 'ship-3d-20261223-realistic-v4';
+const CACHE_NAME = 'ship-3d-20261223-guide-link-v1';
 const MODEL_CACHE_NAME = 'ship-3d-models-20261223-realistic-v4';
 
 self.addEventListener('install', (event) => {

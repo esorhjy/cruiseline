@@ -70,6 +70,22 @@ main { min-height: 75vh; }
 .voyage-cover-image { display: block; width: auto; height: 256px; max-width: 100%; object-fit: contain; }
 .view-heading { padding: 26px 0 20px; }
 .view-heading h1 { font-size: 1.75rem; }
+#explore { scroll-margin-top: var(--notebook-nav-height, 4rem); }
+.explore-heading { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: .75rem; }
+.ship-tour {
+    display: inline-flex; align-items: center; justify-content: center; gap: .75rem;
+    min-height: 3rem; padding: .5rem 1rem; border-radius: .625rem;
+    background: linear-gradient(105deg, #083d5e, var(--blue)); color: white;
+    text-decoration: none; font-size: var(--text-control); font-weight: 700; line-height: 1.4;
+}
+.ship-tour svg:first-child { width: 2.75rem; }
+.ship-tour svg:last-child { width: 1.125rem; }
+.ship-tour span { overflow-wrap: anywhere; }
+.ship-tour:hover, .ship-tour:active { background: #083d5e; }
+@media (max-width: 32rem) {
+    .ship-tour { width: 100%; justify-content: flex-start; }
+    .ship-tour svg:last-child { margin-left: auto; }
+}
 .schedule-tabs { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 8px; }
 .schedule-tabs button { display: flex; gap: 10px; align-items: center; justify-content: center; min-height: 52px; border: 0; border-bottom: 3px solid var(--line); border-radius: 0; color: var(--muted); }
 .schedule-tabs button span { font-weight: 800; font-size: 1.25rem; }

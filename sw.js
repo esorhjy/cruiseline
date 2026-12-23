@@ -1,4 +1,4 @@
-const APP_BUILD_ID = '2026-11-19-public-guide-v1';
+const APP_BUILD_ID = '2026-12-23-ship-link-v1';
 const CORE_CACHE_NAME = `dcl-guide-${APP_BUILD_ID}`;
 const RUNTIME_CACHE_NAME = `${CORE_CACHE_NAME}-runtime`;
 const VERSIONED_CORE_ASSETS = [
@@ -26,6 +26,7 @@ const CORE_ASSETS_TO_CACHE = [
 ];
 
 const EXCLUDED_PATHS = new Set([]);
+const SHIP_SCOPE = new URL('ship-3d/', self.registration.scope).href;
 const EXCLUDED_HOSTS = new Set(['api.open-meteo.com']);
 const RUNTIME_CACHEABLE_DESTINATIONS = new Set(['document', 'style', 'script', 'image', 'font']);
 const CORE_ASSET_PATHS = new Set(
@@ -48,7 +49,7 @@ function shouldBypassRequest(request) {
     return true;
   }
 
-  return EXCLUDED_PATHS.has(url.pathname) || EXCLUDED_HOSTS.has(url.hostname);
+  return url.href.startsWith(SHIP_SCOPE) || EXCLUDED_PATHS.has(url.pathname) || EXCLUDED_HOSTS.has(url.hostname);
 }
 
 function shouldHandleRuntimeCache(request) {
@@ -134,7 +135,7 @@ self.addEventListener('activate', (event) => {
       const cacheNames = await caches.keys();
       await Promise.all(
         cacheNames.map((cacheName) => {
-          if (cacheName !== CORE_CACHE_NAME && cacheName !== RUNTIME_CACHE_NAME) {
+          if (cacheName.startsWith('dcl-guide-') && cacheName !== CORE_CACHE_NAME && cacheName !== RUNTIME_CACHE_NAME) {
             return caches.delete(cacheName);
           }
           return null;

@@ -5101,6 +5101,9 @@ document.addEventListener('DOMContentLoaded', function () {
         const singaporeDate = new Intl.DateTimeFormat('en-CA', {timeZone: 'Asia/Singapore', year: 'numeric', month: '2-digit', day: '2-digit'}).format(new Date());
         const travelDates = {'2027-01-25':'day1','2027-01-26':'day2','2027-01-27':'day3','2027-01-28':'day4'};
         setScheduleTab(travelDates[singaporeDate] || 'day1');
+        const tour = document.querySelector('.ship-tour');
+        if (location.protocol === 'file:') tour.href = './ship-3d/dist-portable/index.html#from-explore';
+        tour.addEventListener('click', () => captureExploreOrigin(tour));
         document.querySelectorAll('[data-explore-tab]').forEach(button => button.addEventListener('click', () => {
             setExploreTab(button.dataset.exploreTab);
             history.replaceState({journeyReturn: notebookState.journeyReturn}, '', button.dataset.exploreTab === 'facilities' ? '#explore' : '#explore/' + button.dataset.exploreTab);
